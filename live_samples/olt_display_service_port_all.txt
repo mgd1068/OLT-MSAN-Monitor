@@ -1,0 +1,38 @@
+[37D                                     [37D  ALARM NAME  : The loss of signals occurs on the ethernet port of the ONT
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 1, PortID: 1, ONT ID: 47, Ethernet PortID: 2
+  DESCRIPTION : The loss of signals occurs on the ethernet port of the ONT and the related service is interrupted
+  CAUSE       : A loss of signal occurs on the Ethernet port of the ONT
+  ADVICE      : Ensure that the network cable is inserted into the corresponding Ethernet port of the ONT and the network cable does not loosen
+  --- END
+
+  ALARM 592539 FAULT WARNING 0x2e313024 EQUIPMENT 22-01-2025 17:07:38+02:00
+  ALARM NAME  : The loss of signals occurs on the ethernet port of the ONT
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 1, PortID: 1, ONT ID: 47, Ethernet PortID: 1
+  DESCRIPTION : The loss of signals occurs on the ethernet port of the ONT and the related service is interrupted
+  CAUSE       : A loss of signal occurs on the Ethernet port of the ONT
+  ADVICE      : Ensure that the network cable is inserted into the corresponding Ethernet port of the ONT and the network cable does not loosen
+  --- END
+
+  ALARM 591171 FAULT MAJOR 0x023100f1 EQUIPMENT 15-01-2025 10:41:05+02:00
+  ALARM NAME  : The extended BIOS password is not set
+  SRVEFF      : NSA
+  PARAMETERS  : FrameID: 0, SlotID: 8
+  DESCRIPTION : The extended BIOS password is not set, which makes the system insecure
+  CAUSE       : The extended BIOS password is not set
+  ADVICE      : Set the extended BIOS password
+  --- END
+
+  ALARM 591160 FAULT MAJOR 0x023100f1 EQUIPMENT 15-01-2025 10:00:32+02:00
+  ALARM NAME  : The extended BIOS password is not set
+  SRVEFF      : NSA
+  PARAMETERS  : FrameID: 0, SlotID: 9
+  DESCRIPTION : The extended BIOS password is not set, which makes the system insecure
+  CAUSE       : The extended BIOS password is not set
+  ADVICE      : Set the extended BIOS password
+  --- END
+
+MA5800-X7(config)#isplayservice-portall
+                  ^
+  % Unknown command, the error locates at '^'

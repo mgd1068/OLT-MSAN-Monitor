@@ -1,0 +1,61 @@
+
+
+  Command:
+          display alarm active all
+  ALARM 702558 FAULT WARNING 0x2e313024 EQUIPMENT 06-03-2026 11:08:07+02:00
+  ALARM NAME  : The loss of signals occurs on the ethernet port of the ONT
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 1, PortID: 1, ONT ID: 34, Ethernet PortID: 3
+  DESCRIPTION : The loss of signals occurs on the ethernet port of the ONT and the related service is interrupted
+  CAUSE       : A loss of signal occurs on the Ethernet port of the ONT
+  ADVICE      : Ensure that the network cable is inserted into the corresponding Ethernet port of the ONT and the network cable does not loosen
+  --- END
+
+  ALARM 702557 FAULT WARNING 0x2e313024 EQUIPMENT 06-03-2026 11:08:07+02:00
+  ALARM NAME  : The loss of signals occurs on the ethernet port of the ONT
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 1, PortID: 1, ONT ID: 34, Ethernet PortID: 1
+  DESCRIPTION : The loss of signals occurs on the ethernet port of the ONT and the related service is interrupted
+  CAUSE       : A loss of signal occurs on the Ethernet port of the ONT
+  ADVICE      : Ensure that the network cable is inserted into the corresponding Ethernet port of the ONT and the network cable does not loosen
+  --- END
+
+  ALARM 702534 FAULT WARNING 0x2e313024 EQUIPMENT 06-03-2026 09:48:40+02:00
+  ALARM NAME  : The loss of signals occurs on the ethernet port of the ONT
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 1, PortID: 1, ONT ID: 35, Ethernet PortID: 4
+  DESCRIPTION : The loss of signals occurs on the ethernet port of the ONT and the related service is interrupted
+  CAUSE       : A loss of signal occurs on the Ethernet port of the ONT
+  ADVICE      : Ensure that the network cable is inserted into the corresponding Ethernet port of the ONT and the network cable does not loosen
+  --- END
+
+  ALARM 702533 FAULT WARNING 0x2e313024 EQUIPMENT 06-03-2026 09:48:40+02:00
+  ALARM NAME  : The loss of signals occurs on the ethernet port of the ONT
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 1, PortID: 1, ONT ID: 35, Ethernet PortID: 3
+  DESCRIPTION : The loss of signals occurs on the ethernet port of the ONT and the related service is interrupted
+  CAUSE       : A loss of signal occurs on the Ethernet port of the ONT
+  ADVICE      : Ensure that the network cable is inserted into the corresponding Ethernet port of the ONT and the network cable does not loosen
+  --- END
+
+  ALARM 702532 FAULT WARNING 0x2e313024 EQUIPMENT 06-03-2026 09:48:40+02:00
+  ALARM NAME  : The loss of signals occurs on the ethernet port of the ONT
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 1, PortID: 1, ONT ID: 35, Ethernet PortID: 2
+  DESCRIPTION : The loss of signals occurs on the ethernet port of the ONT and the related service is interrupted
+  CAUSE       : A loss of signal occurs on the Ethernet port of the ONT
+  ADVICE      : Ensure that the network cable is inserted into the corresponding Ethernet port of the ONT and the network cable does not loosen
+  --- END
+
+  ALARM 702080 FAULT WARNING 0x2e112007 SERVICE QUALITY 04-03-2026 15:25:50+02:00
+  ALARM NAME  : The distribute fiber is broken or the OLT cannot receive expected optical signals from the ONT(LOSi/LOBi)
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 1, PortID: 0, ONT ID: 2, Equipment ID: Speedport 7 Typ B
+  DESCRIPTION : The OLT cannot receive expected optical signals from the ONT in four consecutive frames
+  CAUSE       : (1) The fiber is broken
+(2) The quality of the optical path is poor
+(3) The ONT hardware fails
+  ADVICE      : (1) Check tributary optical fiber connection and backbone optical fiber orderly, clean the fiber connector and replace the fiber if necessary
+(2) Ensure that the optical attenuation of the optical path is normal
+(3) Reset the ONT or replace the ONT
+  --- END

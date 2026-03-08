@@ -1,0 +1,222 @@
+
+
+  Command:
+          display vdsl port state 0/0 
+  ------------------------------------------------------------------------------
+  Line info:
+  ------------------------------------------------------------------------------
+  Port   Status         Loopback                 Alarm         Spec         UPBO
+                                                 Temp          Prof         Prof
+  ------------------------------------------------------------------------------
+     0   Activated      Disable                      1            6            4
+     1   Activating     Disable                      1            6            4
+     2   Activated      Disable                      1            6            4
+     3   Activated      Disable                      1            6            4
+     4   Activated      Disable                      1            6            4
+     5   Activating     Disable                      1            6            4
+     6   Activated      Disable                      1            6            4
+     7   Activated      Disable                      1            6            4
+     8   Activated      Disable                      1            4            3
+     9   Activated      Disable                      1            4            3
+    10   Activated      Disable                      1            6            4
+    11   Activating     Disable                      1            6            4
+    12   Activating     Disable                      1            6            4
+    13   Activating     Disable                      1            6            4
+    14   Activating     Disable                      1            6            4
+    15   Activating     Disable                      1            6            4
+    16   Activating     Disable                      1            6            4
+    17   Activating     Disable                      1            6            4
+    18   Activating     Disable                      1            6            4
+    19   Activating     Disable                      1            6            4
+    20   Activating     Disable                      1            6            4
+    21   Activating     Disable                      1            6            4
+    22   Activating     Disable                      1            6            4
+    23   Activating     Disable                      1            6            4
+    24   Activated      Disable                      1            6            4
+    25   Activated      Disable                      1            6            4
+    26   Activated      Disable                      1            6            4
+    27   Activating     Disable                      1            6            4
+    28   Activated      Disable                      1            6            4
+    29   Activated      Disable                      1            6            4
+    30   Activated      Disable                      1            6            4
+    31   Activating     Disable                      1            6            4
+    32   Activating     Disable                      1            6            4
+    33   Activating     Disable                      1            4            3
+    34   Activating     Disable                      1            6            4
+    35   Activating     Disable                      1            6            4
+    36   Activating     Disable                      1            6            4
+    37   Activated      Disable                      1            6            4
+    38   Activating     Disable                      1           11            2
+    39   Activating     Disable                      1            6            4
+    40   Activating     Disable                      1            6            4
+    41   Activating     Disable                      1            6            4
+    42   Activating     Disable                      1            6            4
+    43   Activating     Disable                      1            6            4
+    44   Activating     Disable                      1            6            4
+    45   Activating     Disable                      1            6            4
+    46   Activating     Disable                      1            6            4
+    47   Activating     Disable                      1            6            4
+    48   Activated      Disable                      1            6            4
+    49   Activating     Disable                      1            6            4
+    50   Activating     Disable                      1            6            4
+    51   Activating     Disable                      1            4            3
+    52   Activating     Disable                      1            4            3
+    53   Activated      Disable                      1            6            4
+    54   Activating     Disable                      1            6            4
+    55   Activating     Disable                      1            6            4
+    56   Activating     Disable                      1            6            4
+    57   Activating     Disable                      1            6            4
+    58   Activating     Disable                      1            6            4
+    59   Activating     Disable                      1            6            4
+    60   Activating     Disable                      1            6            4
+    61   Activating     Disable                      1            6            4
+    62   Activating     Disable                      1            6            4
+    63   Activating     Disable                      1            6            4
+  ------------------------------------------------------------------------------
+  Total number of activated ports  :  18
+  Total number of unactivated ports:  46
+
+  ------------------------------------------------------------------------------
+  Port   SOS prof  DPBO prof     RFI prof      NM prof      VN prof     INM prof
+  ------------------------------------------------------------------------------
+     0          1          1            2            8            2            1
+     1          1          1            2            8            2            1
+     2          1          1            2            8            2            1
+     3          1          1            2            8            2            1
+     4          1          1            2            8            2            1
+     5          1          1            2            8            2            1
+     6          1          1            2            8            2            1
+     7          1          1            2            8            2            1
+     8          1          1            2            6            2            1
+     9          1          1            2            6            2            1
+    10          1          1            2            8            2            1
+    11          1          1            2            8            2            1
+    12          1          1            2            8            2            1
+    13          1          1            2            8            2            1
+    14          1          1            2            8            2            1
+    15          1          1            2            8            2            1
+    16          1          1            2            8            2            1
+    17          1          1            2            8            2            1
+    18          1          1            2            8            2            1
+    19          1          1            2            8            2            1
+    20          1          1            2            8            2            1
+    21          1          1            2            8            2            1
+    22          1          1            2            8            2            1
+    23          1          1            2            8            2            1
+    24          1          1            2            8            2            1
+    25          1          1            2            8            2            1
+    26          1          1            2            8            2            1
+    27          1          1            2            8            2            1
+    28          1          1            2            8            2            1
+    29          1          1            2            8            2            1
+    30          1          1            2            8            2            1
+    31          1          1            2            8            2            1
+    32          1          1            2            8            2            1
+    33          1          1            2            6            2            1
+    34          1          1            2            8            2            1
+    35          1          1            2            8            2            1
+    36          1          1            2            8            2            1
+    37          1          1            2            8            2            1
+    38          1          1            2            7            2            1
+    39          1          1            2            8            2            1
+    40          1          1            2            8            2            1
+    41          1          1            2            8            2            1
+    42          1          1            2            8            2            1
+    43          1          1            2            8            2            1
+    44          1          1            2            8            2            1
+    45          1          1            2            8            2            1
+    46          1          1            2            8            2            1
+    47          1          1            2            8            2            1
+    48          1          1            2            8            2            1
+    49          1          1            2            8            2            1
+    50          1          1            2            8            2            1
+    51          1          1            2            6            2            1
+    52          1          1            2            6            2            1
+    53          1          1            2            8            2            1
+    54          1          1            2            8            2            1
+    55          1          1            2            8            2            1
+    56          1          1            2            8            2            1
+    57          1          1            2            8            2            1
+    58          1          1            2            8            2            1
+    59          1          1            2            8            2            1
+    60          1          1            2            8            2            1
+    61          1          1            2            8            2            1
+    62          1          1            2            8            2            1
+    63          1          1            2            8            2            1
+  ------------------------------------------------------------------------------
+  Note:
+  NM:  Noise Margin                        VN: Virtual Noise
+
+  ------------------------------------------------------------------------------
+  Channel info:
+  ------------------------------------------------------------------------------
+  Channel           DDR prof     UDR prof     INP prof   DsRa ratio   UsRa ratio
+  ------------------------------------------------------------------------------
+    0.1                  124           78           17          100          100
+    1.1                  124           78           17          100          100
+    2.1                  124           78           17          100          100
+    3.1                  124           78           17          100          100
+    4.1                  124           78           17          100          100
+    5.1                  124           78           17          100          100
+    6.1                  124           78           17          100          100
+    7.1                  124           78           17          100          100
+    8.1                  106           65            4          100          100
+    9.1                  106           65            4          100          100
+   10.1                  124           78           17          100          100
+   11.1                  124           78           17          100          100
+   12.1                  124           78           17          100          100
+   13.1                  124           78           17          100          100
+   14.1                  124           78           17          100          100
+   15.1                  124           78           17          100          100
+   16.1                  124           78           17          100          100
+   17.1                  124           78           17          100          100
+   18.1                  124           78           17          100          100
+   19.1                  124           78           17          100          100
+   20.1                  124           78           17          100          100
+   21.1                  124           78           17          100          100
+   22.1                  124           78           17          100          100
+   23.1                  124           78           17          100          100
+   24.1                  124           78           17          100          100
+   25.1                  124           78           17          100          100
+   26.1                  124           78           17          100          100
+   27.1                  124           78           17          100          100
+   28.1                  124           78           17          100          100
+   29.1                  124           78           17          100          100
+   30.1                  124           78           17          100          100
+   31.1                  124           78           17          100          100
+   32.1                  124           78           17          100          100
+   33.1                  106           65            4          100          100
+   34.1                  124           78           17          100          100
+   35.1                  124           78           17          100          100
+   36.1                  124           78           17          100          100
+   37.1                  124           78           17          100          100
+   38.1                  102           99           19          100          100
+   39.1                  124           78           17          100          100
+   40.1                  137          114           17          100          100
+   41.1                  124           78           17          100          100
+   42.1                  124           78           17          100          100
+   43.1                  124           78           17          100          100
+   44.1                  124           78           17          100          100
+   45.1                  124           78           17          100          100
+   46.1                  124           78           17          100          100
+   47.1                  124           78           17          100          100
+   48.1                  124           78           17          100          100
+   49.1                  124           78           17          100          100
+   50.1                  124           78           17          100          100
+   51.1                  106           65            4          100          100
+   52.1                  106           65            4          100          100
+   53.1                  124           78           17          100          100
+   54.1                  124           78           17          100          100
+   55.1                  124           78           17          100          100
+   56.1                  124           78           17          100          100
+   57.1                  124           78           17          100          100
+   58.1                  124           78           17          100          100
+   59.1                  124           78           17          100          100
+   60.1                  124           78           17          100          100
+   61.1                  124           78           17          100          100
+   62.1                  124           78           17          100          100
+   63.1                  124           78           17          100          100
+  ------------------------------------------------------------------------------
+  Note:
+  DDR: Downstream Data Rate                UDR: Upstream Data Rate
+  DsRa:Downstream Rate Adaptation Ratio    UsRa:Upstream Rate Adaptation Ratio

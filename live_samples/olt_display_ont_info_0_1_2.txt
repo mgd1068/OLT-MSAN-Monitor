@@ -1,0 +1,6 @@
+
+
+  Command:
+          display ont info 0 1 2 
+                                 ^
+  % Incomplete command, the error locates at '^'

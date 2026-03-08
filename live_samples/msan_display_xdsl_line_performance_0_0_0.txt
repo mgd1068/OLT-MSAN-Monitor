@@ -1,0 +1,3 @@
+display xdsl line-performance0/0/0
+                             ^
+  % Unknown command, the error locates at '^'

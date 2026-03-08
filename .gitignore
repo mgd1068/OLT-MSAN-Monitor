@@ -1,0 +1,17 @@
+# Runtime configuration (contains environment-specific secrets)
+config.yaml
+
+# Runtime data/artifacts
+poll_cache.json
+lab_dashboard.log
+lab_dashboard.log.*
+__pycache__/
+*.pyc
+
+# Local/dev artifacts
+.claude/
+archive/
+
+# Optional local environment files
+.env
+.env.*

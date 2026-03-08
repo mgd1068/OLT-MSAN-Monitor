@@ -1,0 +1,174 @@
+
+
+  Command:
+          display ont info 0 1 all
+  -----------------------------------------------------------------------------
+  F/S/P    ONT        SN         Control     Run      Config   Match    Protect
+           ID                    flag        state    state    state    side 
+  -----------------------------------------------------------------------------
+  0/ 1/0     2 534D42530285559E  active      offline  initial  initial  no 
+  0/ 1/0     5 41524341241280DE  active      online   normal   match    no 
+  0/ 1/0     9 544D4242005C189B  active      online   normal   match    no 
+  0/ 1/0    10 534D4253023D6562  active      offline  initial  initial  no 
+  0/ 1/0    12 41534B5953200011  active      online   normal   match    no 
+  0/ 1/0    14 534D4253023D6558  active      online   normal   match    no 
+  0/ 1/0    17 41534B5941300283  active      online   normal   match    no 
+  0/ 1/0    21 415243412412804C  active      offline  initial  initial  no 
+  0/ 1/0    22 4152434124128038  active      online   normal   match    no 
+  0/ 1/0    24 41524341241280CB  active      online   normal   match    no 
+  0/ 1/0   100 53434F4DA0305FEE  active      offline  initial  initial  no 
+  -----------------------------------------------------------------------------
+  F/S/P   ONT-ID   Description
+  -----------------------------------------------------------------------------
+  0/ 1/0       2   CPE-2 SMBS-HGW01A-SGC
+  0/ 1/0       5   CPE-5 ARCA-HGW01A-ARC
+  0/ 1/0       9   CPE-9 TMBB-FGA2235
+  0/ 1/0      10   Shelf 10 SMBS-Fast5670
+  0/ 1/0      12   CPE-12 ASKY-HGW03A-ASK
+  0/ 1/0      14   Shelf 14 SMBS-Fast5670
+  0/ 1/0      17   Shelf 1 ASKY-41300283
+  0/ 1/0      21   CPE-21 ARCA-HGW01A-ARC
+  0/ 1/0      22   CPE-22 ARCA-HGW01A-ARC
+  0/ 1/0      24   Shelf 24 ARCA-241280CB
+  0/ 1/0     100   Shelf 100 Glasfasermodem
+  -----------------------------------------------------------------------------
+  In port 0/ 1/0 , the total of ONTs are: 11, online: 7
+  -----------------------------------------------------------------------------
+  
+  -----------------------------------------------------------------------------
+  F/S/P    ONT        SN         Control     Run      Config   Match    Protect
+           ID                    flag        state    state    state    side 
+  -----------------------------------------------------------------------------
+  0/ 1/1    25 544D42420039E7F3  active      online   normal   match    no 
+  0/ 1/1    26 534D4253023D6549  active      online   normal   match    no 
+  0/ 1/1    27 4152434124128091  active      online   normal   match    no 
+  0/ 1/1    31 534D4253023D6551  active      offline  initial  initial  no 
+  0/ 1/1    32 534D4253023D6543  active      offline  initial  initial  no 
+  0/ 1/1    33 41534B5953200071  active      online   normal   match    no 
+  0/ 1/1    34 534D4253023D655C  active      online   normal   match    no 
+  0/ 1/1    35 41534B5953200042  active      online   normal   match    no 
+  0/ 1/1    36 41534B5953200083  active      online   normal   match    no 
+  0/ 1/1    37 5A544547DB23F690  active      online   normal   match    no 
+  0/ 1/1    38 54504C4795EB4420  active      online   normal   match    no 
+  0/ 1/1    41 534D4253023D6550  active      offline  initial  initial  no 
+  0/ 1/1    42 544D42420039E804  active      offline  initial  initial  no 
+  0/ 1/1    46 534D4253023D6554  active      online   normal   match    no 
+  0/ 1/1    47 41534B5941300264  active      online   normal   match    no 
+  -----------------------------------------------------------------------------
+  F/S/P   ONT-ID   Description
+  -----------------------------------------------------------------------------
+  0/ 1/1      25   CPE-25 TMBB-FGA2235
+  0/ 1/1      26   Shelf 26 SMBS-Fast5670
+  0/ 1/1      27   CPE-27 ARCA-HGW01A-ARC
+  0/ 1/1      31   Shelf 31 SMBS-Fast5670
+  0/ 1/1      32   Shelf 32 SMBS-Fast5670
+  0/ 1/1      33   CPE-33 ASKY-HGW03A-ASK
+  0/ 1/1      34   CPE-34 SMBS-FAST5670v2
+  0/ 1/1      35   CPE-35 ASKY-HGW02A-ASK
+  0/ 1/1      36   CPE-36 ASKY-HGW03A-ASK
+  0/ 1/1      37   CPE-37 ZTEG-HGW01A-ZTE
+  0/ 1/1      38   CPE-38 TPLG-HGW01A-TPS
+  0/ 1/1      41   Shelf 41 SMBS-Fast5670
+  0/ 1/1      42   TMBB-FGA2233
+  0/ 1/1      46   CPE-46 SMBS-FAST5670
+  0/ 1/1      47   CPE-47 ASKY-HGW01A-ASK
+  -----------------------------------------------------------------------------
+  In port 0/ 1/1 , the total of ONTs are: 15, online: 11
+  -----------------------------------------------------------------------------
+  
+  -----------------------------------------------------------------------------
+  F/S/P    ONT        SN         Control     Run      Config   Match    Protect
+           ID                    flag        state    state    state    side 
+  -----------------------------------------------------------------------------
+  0/ 1/2    24 415243412412804B  active      online   normal   match    no 
+  -----------------------------------------------------------------------------
+  F/S/P   ONT-ID   Description
+  -----------------------------------------------------------------------------
+  0/ 1/2      24   CPE-124 ARCA-HGW01A-ARC
+  -----------------------------------------------------------------------------
+  In port 0/ 1/2 , the total of ONTs are: 1, online: 1
+  -----------------------------------------------------------------------------
+  
+  -----------------------------------------------------------------------------
+  F/S/P    ONT        SN         Control     Run      Config   Match    Protect
+           ID                    flag        state    state    state    side 
+  -----------------------------------------------------------------------------
+  0/ 1/3    10 544D4242005739D9  active      offline  initial  initial  no 
+  0/ 1/3    17 544D424200609283  active      online   normal   match    no 
+  0/ 1/3    18 544D4242006092A1  active      online   normal   match    no 
+  0/ 1/3    19 544D424200609275  active      online   normal   match    no 
+  0/ 1/3    20 544D424200609270  active      online   normal   match    no 
+  0/ 1/3    25 534D42530062A361  active      offline  initial  initial  no 
+  0/ 1/3    26 534D42530062A330  active      online   normal   match    no 
+  0/ 1/3    27 534D42530062A348  active      offline  initial  initial  no 
+  0/ 1/3    28 534D42530062A35D  active      online   normal   match    no 
+  -----------------------------------------------------------------------------
+  F/S/P   ONT-ID   Description
+  -----------------------------------------------------------------------------
+  0/ 1/3      10   CPE-210 TMBB-FGA2233
+  0/ 1/3      17   CPE-217 TMBB-FGA2235
+  0/ 1/3      18   CPE-218 TMBB-FGA2235
+  0/ 1/3      19   CPE-219 TMBB-FGA2235
+  0/ 1/3      20   CPE-220 TMBB-FGA2235
+  0/ 1/3      25   CPE-225 SMBS-FAST5670v2
+  0/ 1/3      26   CPE-226 SMBS-FAST5670v2
+  0/ 1/3      27   CPE-227 SMBS-FAST5670v2
+  0/ 1/3      28   CPE-228 SMBS-FAST5670v2
+  -----------------------------------------------------------------------------
+  In port 0/ 1/3 , the total of ONTs are: 9, online: 6
+  -----------------------------------------------------------------------------
+  
+  -----------------------------------------------------------------------------
+  F/S/P    ONT        SN         Control     Run      Config   Match    Protect
+           ID                    flag        state    state    state    side 
+  -----------------------------------------------------------------------------
+  0/ 1/5     1 544D424200609281  active      online   normal   match    no 
+  0/ 1/5     3 544D424200609279  active      online   normal   match    no 
+  0/ 1/5     5 534D42530062A369  active      online   normal   match    no 
+  0/ 1/5     6 41534B5941300748  active      offline  initial  initial  no 
+  0/ 1/5     7 41534B5941300578  active      offline  initial  initial  no 
+  0/ 1/5     8 41534B5941300743  active      offline  initial  initial  no 
+  0/ 1/5    13 41524341241280E1  active      online   normal   match    no 
+  0/ 1/5    17 534D42530287C74E  active      online   normal   match    no 
+  0/ 1/5    18 534D42530287C735  active      online   normal   match    no 
+  0/ 1/5    19 534D42530287C7ED  active      online   normal   match    no 
+  0/ 1/5    20 534D42530287C7F3  active      online   normal   match    no 
+  0/ 1/5    25 41534B5941300280  active      online   normal   match    no 
+  0/ 1/5    26 41534B5941300265  active      online   normal   match    no 
+  0/ 1/5    27 41534B5941300063  active      offline  initial  initial  no 
+  0/ 1/5    28 41534B5941300310  active      online   normal   match    no 
+  0/ 1/5    33 41534B5941300791  active      offline  initial  initial  no 
+  0/ 1/5    34 41534B5941300716  active      online   normal   match    no 
+  0/ 1/5    35 41534B5941300836  active      offline  initial  initial  no 
+  0/ 1/5    36 41534B5941300667  active      online   normal   match    no 
+  0/ 1/5    41 4152434124128068  active      online   normal   match    no 
+  0/ 1/5    42 41524341241280BE  active      online   normal   match    no 
+  0/ 1/5    44 415243412412807E  active      online   normal   match    no 
+  -----------------------------------------------------------------------------
+  F/S/P   ONT-ID   Description
+  -----------------------------------------------------------------------------
+  0/ 1/5       1   CPE-401 TMBB-FGA2235
+  0/ 1/5       3   CPE-403 TMBB-FGA2235
+  0/ 1/5       5   CPE-405 SMBS-FAST5670v2
+  0/ 1/5       6   CPE-406 ASKY-HGW02A-ASK
+  0/ 1/5       7   CPE-407 ASKY-HGW02A-ASK
+  0/ 1/5       8   CPE-408 ASKY-HGW02A-ASK
+  0/ 1/5      13   CPE-413 ARCA-HGW01A-SGC
+  0/ 1/5      17   CPE-417 SMBS-HGW01A-SGC
+  0/ 1/5      18   CPE-418 SMBS-HGW01A-SGC
+  0/ 1/5      19   CPE-419 SMBS-HGW01A-SGC
+  0/ 1/5      20   CPE-420 SMBS-HGW01A-SGC
+  0/ 1/5      25   CPE-425 ASKY-HGW01A-ASK
+  0/ 1/5      26   CPE-426 ASKY-HGW01A-ASK
+  0/ 1/5      27   CPE-427 ASKY-HGW01A-ASK
+  0/ 1/5      28   CPE-428 ASKY-HGW01A-ASK
+  0/ 1/5      33   CPE-433 ASKY-HGW02A-ASK
+  0/ 1/5      34   CPE-434 ASKY-HGW02A-ASK
+  0/ 1/5      35   CPE-435 ASKY-HGW02A-ASK
+  0/ 1/5      36   CPE-436 ASKY-HGW02A-ASK
+  0/ 1/5      41   CPE-441 ARCA-HGW01A-ARC
+  0/ 1/5      42   CPE-442 ARCA-HGW01A-ARC
+  0/ 1/5      44   CPE-444 ARCA-HGW01A-ARC
+  -----------------------------------------------------------------------------
+  In port 0/ 1/5 , the total of ONTs are: 22, online: 16
+  -----------------------------------------------------------------------------

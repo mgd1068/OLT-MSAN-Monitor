@@ -1,0 +1,155 @@
+# =============================================================================
+# HUAWEI Lab Dashboard — Configuration Template (without secrets)
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# Jump Host — SSH tunnel for remote environments
+# In production (dashboard runs on jump host itself): enabled: false
+# ---------------------------------------------------------------------------
+jump_host:
+  enabled: true
+  host: "192.168.100.10"
+  port: 22
+  # Authentication: either use_agent OR username/password
+  use_agent: true
+  look_for_keys: true
+  identity_file: "/home/<user>/.ssh/id_rsa"    # Optional explicit key path
+  identity_passphrase: ""                       # Optional passphrase
+  username: "<jump_host_username>"
+  password: ""                                  # Only used when use_agent: false
+  connect_timeout: 30
+  keepalive_interval: 60
+
+# ---------------------------------------------------------------------------
+# Devices — define as many OLT/MSAN devices as needed
+# ---------------------------------------------------------------------------
+devices:
+  - id: "olt-01"
+    name: "LAB-OLT-01"
+    type: "olt"
+    model: "MA5800-X15"
+    host: "10.0.0.10"
+    port: 22
+    username: "<olt_username>"
+    password: "<olt_password>"
+    enable_password: ""
+    ssh_legacy_rsa: false
+    connect_timeout: 30
+    command_timeout: 90
+    max_slots: 21
+    gpon_ports_per_board: 16
+    xgspon_ports_per_board: 8
+    description: "OLT device"
+    location: "Rack A"
+
+  - id: "msan-01"
+    name: "LAB-MSAN-01"
+    type: "msan"
+    model: "MA5603T"
+    host: "10.0.0.20"
+    port: 22
+    username: "<msan_username>"
+    password: "<msan_password>"
+    enable_password: ""
+    ssh_legacy_rsa: true
+    connect_timeout: 30
+    command_timeout: 30
+    max_slots: 14
+    vdsl_ports_per_board: 48
+    adsl_ports_per_board: 48
+    description: "MSAN device"
+    location: "Rack A"
+
+# ---------------------------------------------------------------------------
+# Polling
+# ---------------------------------------------------------------------------
+polling:
+  interval_seconds: 300
+  retry_on_failure: true
+  retry_delay_seconds: 60
+  max_consecutive_failures: 5
+
+# ---------------------------------------------------------------------------
+# Web server
+# ---------------------------------------------------------------------------
+web:
+  host: "0.0.0.0"
+  port: 8081
+  debug: false
+
+# ---------------------------------------------------------------------------
+# Logging
+# ---------------------------------------------------------------------------
+logging:
+  level: "INFO"
+  file: "lab_dashboard.log"
+  max_size_mb: 50
+  backup_count: 3
+
+# ---------------------------------------------------------------------------
+# Dashboard rendering
+# ---------------------------------------------------------------------------
+dashboard:
+  language: "de"
+  title: "Lab Dashboard — OLT + MSAN"
+  auto_refresh: true
+  refresh_interval_seconds: 300
+  show_overview: true
+  show_optics: true
+  show_line_quality: true
+
+# ---------------------------------------------------------------------------
+# Thresholds (green/yellow/red)
+# ---------------------------------------------------------------------------
+thresholds:
+  optical_rx_power:
+    good: -15.0
+    warning: -25.0
+  xdsl_snr:
+    good: 10.0
+    warning: 6.0
+  xdsl_crc:
+    good: 50
+    warning: 200
+  ont_temperature:
+    good: 45.0
+    warning: 55.0
+  xdsl_attenuation:
+    good: 30.0
+    warning: 50.0
+
+# ---------------------------------------------------------------------------
+# Alarm filtering
+# ---------------------------------------------------------------------------
+alarms:
+  min_severity: "minor"
+  ignore_patterns: []
+
+# ---------------------------------------------------------------------------
+# Phase 2: Provisioning (prepared, currently inactive)
+# ---------------------------------------------------------------------------
+provisioning:
+  enabled: false
+  require_confirmation: true
+  audit_log:
+    enabled: true
+    file: "audit.log"
+  default_profiles:
+    olt:
+      line_profile: "default-ftth"
+      service_profile: "default-internet"
+      vlan: 100
+    msan:
+      vdsl_line_profile: "VDSL2-17a"
+      adsl_line_profile: "ADSL2+"
+
+# ---------------------------------------------------------------------------
+# Demo mode (sample data without SSH)
+# ---------------------------------------------------------------------------
+demo_mode: false
+demo:
+  olt_ont_count: 150
+  msan_port_count: 140
+  offline_ratio: 0.08
+  pending_count: 4
+  alarm_count: 5

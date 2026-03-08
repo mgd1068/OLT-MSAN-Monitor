@@ -1,0 +1,3 @@
+display xdsl channel-info0/1/0
+                             ^
+  % Unknown command, the error locates at '^'

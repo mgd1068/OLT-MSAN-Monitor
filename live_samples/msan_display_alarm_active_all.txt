@@ -1,0 +1,58 @@
+
+
+  Command:
+          display alarm active all 
+
+  ALARM 759 FAULT MAJOR 0x0a310021 EQUIPMENT 2025-06-30 13:29:11+02:00 DST
+  ALARM NAME  : The upstream ethernet port connection fails or the state of 
+                it is abnormal
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 8, PortID: 1
+  DESCRIPTION : The upstream ethernet port fails and all the services on this
+                port are interrupted
+  CAUSE       : (1)The port is offline
+                (2)The status of the board changes
+                (3)The electronic switch is changed
+  ADVICE      : (1)Check whether the ethernet cable is normal
+                (2)Ensure that the board is in the normal state
+                (3)Ensure that the electronic switch is correctly set
+  --- END
+
+  ALARM 758 FAULT CRITICAL 0x0a31a0de EQUIPMENT 2025-06-30 13:28:34+02:00 DST
+  ALARM NAME  : The optical transceiver is absence
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 8, PortID: 1
+  DESCRIPTION : The optical transceiver status has changed into absence
+  CAUSE       : The optical transceiver of the port is not in position
+  ADVICE      : (1)Insert the optical transceiver into the port again
+                (2)Replace the board or the daughter board where the optical 
+                transceiver resides, and then insert the optical transceiver
+  --- END
+
+  ALARM 757 FAULT CRITICAL 0x0a31a0e2 EQUIPMENT 2025-06-30 13:28:33+02:00 DST
+  ALARM NAME  : The LOS occurs on the Ethernet optical port
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 8, PortID: 1
+  DESCRIPTION : The LOS occurs on the Ethernet optical port
+  CAUSE       : (1)The optical fiber is not properly connected
+                (2)The optical path is faulty
+  ADVICE      : (1)Check whether the optical fiber is properly connected. If 
+                not, re-connect it
+                (2)Replace the optical fiber
+  --- END
+
+  ALARM 697 FAULT WARNING 0x3d310025 EQUIPMENT 2025-02-12 12:27:59+01:00
+  ALARM NAME  : The port error sample feedback abnormal
+  SRVEFF      : SA
+  PARAMETERS  : FrameID: 0, SlotID: 0, PortID: 7
+  DESCRIPTION : The port error sample feedback abnormal(for example, the 
+                error sample message is incomplete, the message content is 
+                incorrect, or the error sample feedback is not received)
+  CAUSE       : (1) The CPE connected to the port is incompatible with the CO
+                (2) An error occurs during error sample message transmission 
+                due to too strong burst crosstalk on the port
+  ADVICE      : (1) Replace the CPE if the alarm is reported two consecutive 
+                times or more
+                (2) Check the variation of cable condition, set appropriate 
+                protection measures against crosstalk
+  --- END

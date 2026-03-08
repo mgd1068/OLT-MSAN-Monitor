@@ -1,0 +1,3 @@
+display port stateall
+                             ^
+  % Unknown command, the error locates at '^'

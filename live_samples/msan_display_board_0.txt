@@ -1,0 +1,17 @@
+  -------------------------------------------------------------------------
+  SlotID  BoardName  Status          SubType0 SubType1    Online/Offline
+  -------------------------------------------------------------------------
+  0       H80DVCPM   Normal                           
+  1       H80DSDPM   Normal                           
+  2       H807GPBH   Normal                           
+  3     
+  4     
+  5     
+  6       H801SCUK   Active_normal   CKMC             
+  7     
+  8       H802GICK   Normal                           
+  9     
+  10    
+  11    
+  12      H806VPEC   Normal                           
+  -------------------------------------------------------------------------

@@ -1,0 +1,3 @@
+display vdsl line-operation-data0/1/1
+                             ^
+  % Unknown command, the error locates at '^'

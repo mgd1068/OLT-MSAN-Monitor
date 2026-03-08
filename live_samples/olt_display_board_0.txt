@@ -1,0 +1,20 @@
+
+
+  Command:
+          display board 0
+  -------------------------------------------------------------------------
+  SlotID  BoardName  Status          SubType0 SubType1    Online/Offline
+  -------------------------------------------------------------------------
+  0     
+  1       H902GPHF   Normal                           
+  2     
+  3       H905FLHF   Normal                           
+  4     
+  5       H902CSHF   Normal                           
+  6     
+  7     
+  8       H902MPLB   Standby_normal  CKUB             
+  9       H902MPLB   Active_normal   CKUB             
+  10      H902PILA   Normal                           
+  11      H902PILA   Normal                           
+  -------------------------------------------------------------------------
